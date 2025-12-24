@@ -1,0 +1,257 @@
+#EXTM3U
+#EXTINF:-1 logo="https://atcs.denpasarkota.go.id/assets/img/logo.png", INFO - ATCS Denpasar
+https://atcs.denpasarkota.go.id/assets/img/logo.png
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG GUNUNG AGUNG
+https://atcs.denpasarkota.go.id/stream/A001GUNUNGAGUNGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG KAPTEN SUJANA
+https://atcs.denpasarkota.go.id/stream/A002KAPTENSUJANAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG GUNUNG SALAK
+https://atcs.denpasarkota.go.id/stream/A003GUNUNGSALAKPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG TEUKU UMAR 1
+https://atcs.denpasarkota.go.id/stream/A004TEUKUUMARPTZ1/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG TEUKU UMAR 2
+https://atcs.denpasarkota.go.id/stream/A004TEUKUUMARPTZ2/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG BATANTA
+https://atcs.denpasarkota.go.id/stream/A005BATANTAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG SOPUTAN
+https://atcs.denpasarkota.go.id/stream/A006SOPUTANPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG MAHENDRADATTA
+https://atcs.denpasarkota.go.id/stream/A008MAHENDRADATTAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG BALUN
+https://atcs.denpasarkota.go.id/stream/A007BALUNPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PERUMNAS
+https://atcs.denpasarkota.go.id/stream/A009PERUMNASPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PERMATA HIJAU
+https://atcs.denpasarkota.go.id/stream/A010PERMATAHIJAUPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG MERPATI
+https://atcs.denpasarkota.go.id/stream/A011MERPATIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PULAU SAELUS
+https://atcs.denpasarkota.go.id/stream/A012PULAUSAELUSPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG SIDAKARYA
+https://atcs.denpasarkota.go.id/stream/A013SIDAKARYAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG KAPTEN JAPA
+https://atcs.denpasarkota.go.id/stream/A014KAPTENJAPAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG MELATI
+https://atcs.denpasarkota.go.id/stream/A015MELATIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG YOS SUDARSO
+https://atcs.denpasarkota.go.id/stream/A016YOSSUDARSOPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PUPUTAN
+https://atcs.denpasarkota.go.id/stream/A017PUPUTANPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG DEWI SARTIKA
+https://atcs.denpasarkota.go.id/stream/A018DEWISARTIKAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG FE UNUD
+https://atcs.denpasarkota.go.id/stream/A019FEUNUDPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG WATURENGGONG
+https://atcs.denpasarkota.go.id/stream/A020WATURENGGONGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PULAU BUTON
+https://atcs.denpasarkota.go.id/stream/A021PULAUBUTONPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PULAU BUTON PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A021PULAUBUTONPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG UBUNG 1
+https://atcs.denpasarkota.go.id/stream/A022UBUNGPTZ1/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG UBUNG 2
+https://atcs.denpasarkota.go.id/stream/A022UBUNGPTZ2/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG CATURMUKA
+https://atcs.denpasarkota.go.id/stream/A023CATURMUKAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG ARJUNA
+https://atcs.denpasarkota.go.id/stream/A024ARJUNAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG THAMRIN
+https://atcs.denpasarkota.go.id/stream/A025THAMRINPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PULAU BIAK
+https://atcs.denpasarkota.go.id/stream/A026PULAUBIAKPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG GUNUNG SUBUR
+https://atcs.denpasarkota.go.id/stream/A027GUNUNGSUBURPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PULAU GALANG
+https://atcs.denpasarkota.go.id/stream/A028PULAUGALANGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG TANGKUBAN PERAHU
+https://atcs.denpasarkota.go.id/stream/A029TANGKUBANPERAHUPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG CARGO
+https://atcs.denpasarkota.go.id/stream/A030CARGOPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PIDADA
+https://atcs.denpasarkota.go.id/stream/A031PIDADAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG AHMAD YANI
+https://atcs.denpasarkota.go.id/stream/A032AHMADYANIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG NANGKA 1
+https://atcs.denpasarkota.go.id/stream/A033NANGKAPTZ1/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG NANGKA 2
+https://atcs.denpasarkota.go.id/stream/A033NANGKAPTZ2/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG KENYERI
+https://atcs.denpasarkota.go.id/stream/A034KENYERIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG NOJA
+https://atcs.denpasarkota.go.id/stream/A035NOJAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG TRENGGULI
+https://atcs.denpasarkota.go.id/stream/A036TRENGGULIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG KEN AROK
+https://atcs.denpasarkota.go.id/stream/A037KENAROKPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG TOHPATI
+https://atcs.denpasarkota.go.id/stream/A038TOHPATIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG KEBO IWA
+https://atcs.denpasarkota.go.id/stream/A039KEBOIWAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG SEKARSARI
+https://atcs.denpasarkota.go.id/stream/A040SEKARSARIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG GEMITIR
+https://atcs.denpasarkota.go.id/stream/A041GEMITIRPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG SEDAP MALAM
+https://atcs.denpasarkota.go.id/stream/A042SEDAPMALAMPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG GUNUNG GALUNGGUNG
+https://atcs.denpasarkota.go.id/stream/A043GUNUNGGALUNGGUNGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG WARIBANG
+https://atcs.denpasarkota.go.id/stream/A044WARIBANGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG SURABI
+https://atcs.denpasarkota.go.id/stream/A045SURABIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG SUBITA
+https://atcs.denpasarkota.go.id/stream/A046SUBITAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG KECUBUNG
+https://atcs.denpasarkota.go.id/stream/A047KECUBUNGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG NUSA INDAH
+https://atcs.denpasarkota.go.id/stream/A048NUSAINDAHPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG TUKAD UNDA
+https://atcs.denpasarkota.go.id/stream/A049TUKADUNDAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG TUKAD BARITO PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A113TUKADBARITOPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG TUKAD BARITO
+https://atcs.denpasarkota.go.id/stream/A113TUKADBARITOPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG SURADIPA PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A114SURADIPAPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG SURADIPA
+https://atcs.denpasarkota.go.id/stream/A114SURADIPAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG ANTASURA
+https://atcs.denpasarkota.go.id/stream/A115ANTASURAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG ANTASURA PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A115ANTASURAPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PEMOGAN PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A116PEMOGANPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG PEMOGAN
+https://atcs.denpasarkota.go.id/stream/A116PEMOGANPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG GUNUNG SANGHYANG PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A117GUNUNGSANGHYANGPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG GUNUNG SANGHYANG
+https://atcs.denpasarkota.go.id/stream/A117GUNUNGSANGHYANGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG KAPTEN AGUNG
+https://atcs.denpasarkota.go.id/stream/A052KAPTENAGUNGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG 6 TEUKU UMAR PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A053SIMPANG6TEUKUUMARPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG 6 TEUKU UMAR
+https://atcs.denpasarkota.go.id/stream/A053SIMPANG6TEUKUUMARPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",GAJAH MADA BARAT PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A103GAJAHBADABARATPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG GAJAH MADA BARAT
+https://atcs.denpasarkota.go.id/stream/A054GAJAHMADABARATPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",PELABUHAN SANUR 2
+https://atcs.denpasarkota.go.id/stream/A064PANTAIMATAHARITERBITPTZ2/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",PELABUHAN SANUR 1
+https://atcs.denpasarkota.go.id/stream/A063PANTAIMATAHARITERBITPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",RUAS JALAN UDAYANA
+https://atcs.denpasarkota.go.id/stream/A065UDAYANAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",RUAS JALAN RAYA PUPUTAN
+https://atcs.denpasarkota.go.id/stream/A066PUPUTANPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG NANGKA UTARA-KEMUDA
+https://atcs.denpasarkota.go.id/stream/A067NANGKAUTARAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG SEROJA-KEMUDA
+https://atcs.denpasarkota.go.id/stream/A068SEROJAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIMPANG TRENGGANA-PADMA
+https://atcs.denpasarkota.go.id/stream/A069PADMAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",PATUNG TITI BANDA
+https://atcs.denpasarkota.go.id/stream/A070TITIBANDAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",BUNDARAN HANG TUAH
+https://atcs.denpasarkota.go.id/stream/A071BUNDARANHANGTUAHPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",DURIAN - KALIASEM
+https://atcs.denpasarkota.go.id/stream/A072DURIAN-KALIASEMPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",DURIAN - KALIASEM PANORAMIC
+https://atcs.denpasarkota.go.id/stream/072DURIAN-KALIASEMPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",AHMAD YANI - MARUTI
+https://atcs.denpasarkota.go.id/stream/A073AHMADYANI-MARUTIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",AHMAD YANI - MARUTI PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A073AHMADYANI-MARUTIPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",AHMAD YANI - MULAWARMAN PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A074AHMADYANI-MULAWARMANPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",AHMAD YANI - MULAWARMAN
+https://atcs.denpasarkota.go.id/stream/A074AHMADYANI-MULAWARMANPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",PASAR SATRIA
+https://atcs.denpasarkota.go.id/stream/A075PASARSATRIAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",PASAR SATRIA PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A075PASARSATRIAPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",BANJAR TAINSIAT PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A076BANJARTAINSIATPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",BANJAR TAINSIAT
+https://atcs.denpasarkota.go.id/stream/A076BANJARTAINSIATPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",BANJAR BALUN
+https://atcs.denpasarkota.go.id/stream/A077BANJARBALUNPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",BANJAR BALUN PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A077BANJARBALUNPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",WIBISANA - SETIABUDI
+https://atcs.denpasarkota.go.id/stream/A078WIBISANA-SETIABUDIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",WIBISANA - SETIABUDI PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A078WIBISANA-SETIABUDIPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",LAPANG PUPUTAN UTARA
+https://atcs.denpasarkota.go.id/stream/A079LAPANGPUPUTANUTARAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",LAPANG PUPUTAN UTARA PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A079LAPANGPUPUTANUTARAPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SULI - SARI GADING
+https://atcs.denpasarkota.go.id/stream/A080SULI-SARIGADINGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SULI - SARI GADING PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A080SULI-SARIGADINGPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",BANJAR TAMPAK GANGSUL
+https://atcs.denpasarkota.go.id/stream/A081BANJARTAMPAKGANGSULPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",BANJAR TAMPAK GANGSUL PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A081BANJARTAMPAKGANGSULPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",VETERAN - ABIMANYU
+https://atcs.denpasarkota.go.id/stream/A082VETERAN-ABIMANYUPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",VETERAN - ABIMANYU PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A082VETERAN-ABIMANYUPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",PURA DALEM YANG BATU PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A083PURADALEMYANGBATUPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",PURA DALEM YANG BATU
+https://atcs.denpasarkota.go.id/stream/A083PURADALEMYANGBATUPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",POJOK SELATAN MUSEUM BALI
+https://atcs.denpasarkota.go.id/stream/A084POJOKSELATANMUSEUMBALIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",POJOK SELATAN MUSEUM BALI PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A084POJOKSELATANMUSEUMBALIPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",POJOK UTARA JAGATNATHA
+https://atcs.denpasarkota.go.id/stream/A085POJOKUTARAJAGATNATHAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",POJOK UTARA JAGATNATHA PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A085POJOKUTARAJAGATNATHAPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",TRENGGANA - SIULAN
+https://atcs.denpasarkota.go.id/stream/A086TRENGGANA-SIULANPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",TRENGGANA - SIULAN PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A086TRENGGANA-SIULANPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",PASAR AGUNG PENINJOAN
+https://atcs.denpasarkota.go.id/stream/A087PASARAGUNGPENINJOANPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",PASAR AGUNG PENINJOAN PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A087PASARAGUNGPENINJOANPANORAMICZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",TERMINAL KERENENG PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A088TERMINALKERENENGPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",TERMINAL KERENENG
+https://atcs.denpasarkota.go.id/stream/A088TERMINALKERENENGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",RAYA PUPUTAN - TANTULAR
+https://atcs.denpasarkota.go.id/stream/A089RAYAPUPUTAN-LETDATANTULARPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",RAYA PUPUTAN - TANTULAR PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A089RAYAPUPUTAN-LETDATANTULARPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",KAPTEN AGUNG - KAPTEN REGUG PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A090KAPTENAGUNG-KAPTENREGUGPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",KAPTEN AGUNG - KAPTEN REGUG
+https://atcs.denpasarkota.go.id/stream/A090KAPTENAGUNG-KAPTENREGUGPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",KAMBOJA - ANGSOKA
+https://atcs.denpasarkota.go.id/stream/A091KAMBOJA-ANGSOKAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",KAMBOJA - ANGSOKA PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A091KAMBOJA-ANGSOKAPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",KAMBOJA - RIJASA
+https://atcs.denpasarkota.go.id/stream/A092KAMBOJA-RIJASAPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",KAMBOJA - RIJASA PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A092KAMBOJA-RIJASAPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",DPRD KOTA DENPASAR
+https://atcs.denpasarkota.go.id/stream/A093DPRDKOTADENPASARPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",DPRD KOTA DENPASAR PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A093DPRDKOTADENPASARPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",KAMBOJA - RAMPAI
+https://atcs.denpasarkota.go.id/stream/A094KAMBOJA-RAMPAIPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",KAMBOJA - RAMPAI PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A094KAMBOJA-RAMPAIPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",HAYAM WURUK - LELY PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A095HAYAMWURUK-LELYPTZPANORAMIC/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",HAYAM WURUK - LELY
+https://atcs.denpasarkota.go.id/stream/A095HAYAMWURUK-LELYPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIDAKARYA - BEDUGUL
+https://atcs.denpasarkota.go.id/stream/A096SIDAKARYA-BEDUGULPTZ/index.m3u8
+#EXTINF:-1 group-title="ATCS Denpasar",SIDAKARYA - BEDUGUL PANORAMIC
+https://atcs.denpasarkota.go.id/stream/A096SIDAKARYA-BEDUGULPANORAMIC/index.m3u8

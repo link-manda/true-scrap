@@ -1,0 +1,174 @@
+﻿﻿-- logger module started --
+main: Running vlc with the default interface. Use 'cvlc' to use vlc without interface.
+main: playlist is empty
+mp4: Fragment sequence discontinuity detected 535535 != 0
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+adaptive: Changing stream format Unknown -> MP4
+adaptive: Changing stream format Unknown -> MP4
+adaptive: Changing stream format Unknown -> MP4
+adaptive: Changing stream format Unknown -> MP4
+adaptive: Changing stream format Unknown -> MP4
+adaptive: Changing stream format Unknown -> MP4
+mp4: Fragment sequence discontinuity detected 15649 != 0
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1158 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1387 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1408 ms)
+main error: buffer deadlock prevented
+adaptive: Changing stream format Unknown -> MP4
+adaptive: Changing stream format Unknown -> MP4
+mp4: Fragment sequence discontinuity detected 668508 != 0
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+adaptive: Changing stream format Unknown -> MP4
+adaptive: Changing stream format Unknown -> MP4
+mp4: Fragment sequence discontinuity detected 836029 != 0
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+mp4: Fragment sequence discontinuity detected 502903 != 0
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+main: end of playlist, exiting
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+-- logger module stopped --
+﻿-- logger module started --
+main: one instance mode ENABLED
+main: Running vlc with the default interface. Use 'cvlc' to use vlc without interface.
+access error: HTTP 404 error
+http error: local stream 1 error: Cancellation (0x8)
+adaptive: Changing stream format Unknown -> TS
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+adaptive: Changing stream format Unknown -> TS
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1057 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1071 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1274 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1344 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1377 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1413 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1427 ms)
+main error: buffer deadlock prevented
+http error: peer error: No error (0x0)
+http error: peer stream 1 error: Cancellation (0x8)
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1446 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1482 ms)
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1494 ms)
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1513 ms)
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1518 ms)
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1540 ms)
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1546 ms)
+http error: local stream 977 error: Cancellation (0x8)
+http error: local stream 977 error: Stream closed (0x5)
+http error: local stream 977 error: Stream closed (0x5)
+http error: local stream 977 error: Stream closed (0x5)
+http error: local stream 977 error: Stream closed (0x5)
+http error: local stream 977 error: Stream closed (0x5)
+gnutls error: Error in the push function.
+gnutls error: The specified session has been invalidated for some reason.
+adaptive: Changing stream format Unknown -> TS
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1120 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1160 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1323 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1347 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1349 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1458 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1461 ms)
+main error: buffer deadlock prevented
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1519 ms)
+http error: peer error: No error (0x0)
+http error: peer stream 1 error: Cancellation (0x8)
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1576 ms)
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1584 ms)
+http error: local stream 1307 error: Cancellation (0x8)
+http error: local stream 1307 error: Stream closed (0x5)
+http error: local stream 1307 error: Stream closed (0x5)
+http error: local stream 1307 error: Stream closed (0x5)
+http error: local stream 1307 error: Stream closed (0x5)
+http error: local stream 1307 error: Stream closed (0x5)
+http error: local stream 1307 error: Stream closed (0x5)
+http error: local stream 1307 error: Stream closed (0x5)
+http error: local stream 1307 error: Stream closed (0x5)
+http error: local stream 1307 error: Stream closed (0x5)
+http error: local stream 1307 error: Stream closed (0x5)
+http error: local stream 1307 error: Stream closed (0x5)
+gnutls error: Error in the push function.
+gnutls error: The specified session has been invalidated for some reason.
+main: end of playlist, exiting
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+-- logger module stopped --
+﻿-- logger module started --
+main: Running vlc with the default interface. Use 'cvlc' to use vlc without interface.
+main: playlist is empty
+mp4: Fragment sequence discontinuity detected 599287 != 0
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+adaptive: Changing stream format Unknown -> MP4
+adaptive: Changing stream format Unknown -> MP4
+main: end of playlist, exiting
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+-- logger module stopped --
+﻿-- logger module started --
+main: one instance mode ENABLED
+main: Running vlc with the default interface. Use 'cvlc' to use vlc without interface.
+access error: HTTP 404 error
+mp4: Fragment sequence discontinuity detected 399509 != 0
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+main error: ES_OUT_SET_(GROUP_)PCR  is called too late (pts_delay increased to 1330 ms)
+main error: buffer deadlock prevented
+main: end of playlist, exiting
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+-- logger module stopped --
+﻿-- logger module started --
+main: one instance mode ENABLED
+main: Running vlc with the default interface. Use 'cvlc' to use vlc without interface.
+main error: too low audio sample frequency (0)
+main error: failed to create audio output
+main error: module not functional
+main error: failed to create audio output
+avcodec: Using D3D11VA (AMD Radeon(TM) Graphics, vendor 1002(ATI), device 15d8, revision ce) for hardware decoding
+main: end of playlist, exiting
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+-- logger module stopped --
+﻿-- logger module started --
+main: one instance mode ENABLED
+main: Running vlc with the default interface. Use 'cvlc' to use vlc without interface.
+adaptive: Changing stream format Unknown -> MP4
+adaptive: Changing stream format Unknown -> MP4
+access error: HTTP connection failure
+access error: HTTP connection failure
+access error: HTTP connection failure
+main error: connection error: Resource temporarily unavailable
+access error: HTTP connection failure
+main error: connection error: Resource temporarily unavailable
+access error: HTTP connection failure
+main error: connection error: Resource temporarily unavailable
+access error: HTTP connection failure
+main error: connection error: Resource temporarily unavailable
+access error: HTTP connection failure
+main error: connection error: Resource temporarily unavailable
+access error: HTTP connection failure
+main error: connection error: Resource temporarily unavailable
+access error: HTTP connection failure
+main error: connection error: Resource temporarily unavailable
+access error: HTTP connection failure
+adaptive: Changing stream format Unknown -> MP4
+main: end of playlist, exiting
+direct3d11 error: SetThumbNailClip failed: 0x800706f4
+-- logger module stopped --

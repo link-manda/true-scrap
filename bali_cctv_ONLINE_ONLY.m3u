@@ -1,0 +1,154 @@
+#EXTM3U
+#EXTINF:-1 logo="https://balisatudata.baliprov.go.id/assets/img/logo-bali.png", INFO - Bali Satu Data (Online)
+https://balisatudata.baliprov.go.id/assets/img/logo-bali.png
+#EXTINF:-1 group-title="Bali CCTV Online",Barat Tugu Singa
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+https://shinobi.bulelengkab.go.id/Amk60KFacq87lQMvTCMHu17u00ONuC/mp4/admin/d4LXaKRi2380/s.mp4
+#EXTINF:-1 group-title="Bali CCTV Online",Baruna Disaster Shelter-CO1 CCTV2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/baruna-disaster-shelter-co1-cctv2/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Besakih-Pintu Keluar Pewaregan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/besakih-pintu-keluar-pewaregan/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Depan Popies 2 / Sky Garden 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/depan-popies-2--sky-garden/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Jalan Seminyak Depan Swalayan Bintang/Gg Keraton
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/jalan-seminyak-depan-swalayan-bintanggg-keraton/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Jl Arjuna Parkiran Pantai DoubleSix 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/jl-arjuna-parkiran-pantai-doublesix/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Jl Raya Tuban, Jl Kediri
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/jl-raya-tuban-jl-kediri/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Jl. Pantai Kuta, Depan Hardrock
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/jl-pantai-kuta-depan-hardrock/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Kantor Lurah Legian-CO1 CCTV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/kantor-lurah-legian-co1-cctv1/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Kantor Lurah Seminyak
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/kantor-lurah-seminyak/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Monumen Ground Zero/Pojok Panin
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/monumen-ground-zeropojok-panin/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",PTZ Laksmigraha
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+https://shinobi.bulelengkab.go.id/Amk60KFacq87lQMvTCMHu17u00ONuC/mp4/admin/0RRzM22qNF80/s.mp4
+#EXTINF:-1 group-title="Bali CCTV Online",Pantai Jerman-CO3 CCTV1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/pantai-jerman-co3-cctv1/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Parkiran Pantai Legian
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/parkiran-pantai-legian/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Pasar Anyar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+https://shinobi.bulelengkab.go.id/Amk60KFacq87lQMvTCMHu17u00ONuC/mp4/admin/44Z85N153j80/s.mp4
+#EXTINF:-1 group-title="Bali CCTV Online",Pasar Seni, Jl Dewi Sartika, Kuta
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/pasar-seni-jl-dewi-sartika-kuta/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Perempatan Sudirman
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/perempatan-sudirman/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Simpang BTDC
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/simpang-btdc/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Simpang Bali Beach
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/simpang-bali-beach/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Simpang Kedonganan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/simpang-kedonganan/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Simpang Ponogoro
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+https://shinobi.bulelengkab.go.id/Amk60KFacq87lQMvTCMHu17u00ONuC/mp4/admin/VmqTvLw4ki80/s.mp4
+#EXTINF:-1 group-title="Bali CCTV Online",Simpang UNUD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/simpang-unud/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Simpang Udayana
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+https://shinobi.bulelengkab.go.id/Amk60KFacq87lQMvTCMHu17u00ONuC/mp4/admin/jRuL9udZUp80/s.mp4
+#EXTINF:-1 group-title="Bali CCTV Online",Simpang patung kuda
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/simpang-patung-kuda/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Terminal Cargo
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/terminal-cargo/index.m3u8
+#EXTINF:-1 group-title="Bali CCTV Online",Terminal Kargo Jembrana
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-ssl-verify=0
+#EXTVLCOPT:network-caching=1000
+#EXTVLCOPT:http-referrer=https://transcode.baliprov.dev/
+https://transcode.baliprov.dev/cctv/terminal-kargo-jembrana/index.m3u8
